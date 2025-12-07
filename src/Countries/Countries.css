@@ -1,0 +1,11 @@
+.card{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.flags{
+    height: 150px;
+    width: 150px;
+    margin-right: 10px;
+}

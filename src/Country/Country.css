@@ -1,0 +1,10 @@
+.border{
+    padding: 10px;
+    margin: 10px;
+    border: 3px solid green;
+    border-radius: 10px;
+}
+
+.visited{
+    background-color: gray;
+}
